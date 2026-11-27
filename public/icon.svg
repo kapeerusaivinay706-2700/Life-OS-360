@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#070B16" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="cyanEdge" x1="120" y1="110" x2="392" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#050811"/>
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)"/>
+  <circle cx="256" cy="256" r="176" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="4" stroke-dasharray="16 10"/>
+  <circle cx="256" cy="256" r="144" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M256 122L368 346L256 298L144 346L256 122Z" stroke="url(#cyanEdge)" stroke-width="18" stroke-linejoin="round" fill="#0EA5E9" fill-opacity="0.14"/>
+  <path d="M256 184L306 286L256 264L206 286L256 184Z" fill="#67E8F9"/>
+</svg>

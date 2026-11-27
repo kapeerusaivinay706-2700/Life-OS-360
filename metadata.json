@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix LIFE OS 360",
+  "description": "Futuristic AI Personal Operating System powered by ARIA for life management, health, B.Tech AI/ML education, GATE preparation, career, finance, and verified automation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
